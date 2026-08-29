@@ -1,0 +1,77 @@
+[
+  {
+    "version_id": "v1.3.0",
+    "timestamp": "2026-08-29T00:13:05.175648",
+    "data_points": 2040,
+    "new_records_added": 20,
+    "metrics": {
+      "accuracy": 0.7745098039215687,
+      "precision": 0.7740585774058577,
+      "recall": 0.8295964125560538,
+      "f1": 0.8008658008658008,
+      "rmse": 39.909793609796615,
+      "mae": 30.925310134887695,
+      "r2": 0.7296916246414185,
+      "model_type": "XGBoost"
+    },
+    "metric_diffs": {
+      "accuracy": -0.0126,
+      "precision": -0.0098,
+      "recall": -0.0113,
+      "f1": -0.0105,
+      "rmse": -0.7144,
+      "r2": -0.0022
+    },
+    "bundle_path": "models\\versions\\model_bundle_v1.3.0.joblib",
+    "status": "Active",
+    "notes": "Unit test retraining run",
+    "trained_by": "TestAdmin"
+  },
+  {
+    "version_id": "v1.2.0",
+    "timestamp": "2026-08-28T23:48:44.858767",
+    "data_points": 2020,
+    "new_records_added": 20,
+    "metrics": {
+      "accuracy": 0.7871287128712872,
+      "precision": 0.7838983050847458,
+      "recall": 0.8409090909090909,
+      "f1": 0.8114035087719298,
+      "rmse": 40.6242097278904,
+      "mae": 32.184547424316406,
+      "r2": 0.7318915128707886,
+      "model_type": "XGBoost"
+    },
+    "metric_diffs": {
+      "accuracy": 0.0246,
+      "precision": 0.0254,
+      "recall": 0.016,
+      "f1": 0.0211,
+      "rmse": 0.5314,
+      "r2": 0.0051
+    },
+    "bundle_path": "models\\versions\\model_bundle_v1.2.0.joblib",
+    "status": "Archived",
+    "notes": "Unit test retraining run",
+    "trained_by": "TestAdmin"
+  },
+  {
+    "version_id": "v1.0.0",
+    "timestamp": "2026-08-28T23:48:43.758228",
+    "data_points": 1000,
+    "metrics": {
+      "accuracy": 0.7625,
+      "precision": 0.7584745762711864,
+      "recall": 0.8248847926267281,
+      "f1": 0.7902869757174393,
+      "rmse": 40.0927650526914,
+      "mae": 31.89202880859375,
+      "r2": 0.7267718315124512,
+      "model_type": "XGBoost"
+    },
+    "bundle_path": "models\\model_bundle.joblib",
+    "status": "Archived",
+    "notes": "Baseline model trained on initial 1,000 project dataset",
+    "trained_by": "System Baseline"
+  }
+]

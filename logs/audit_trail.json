@@ -1,0 +1,132 @@
+[
+  {
+    "event_id": "d1005db4",
+    "timestamp": "2026-08-29T11:29:58.111150",
+    "username": "admin",
+    "role": "Admin",
+    "action": "LOGIN",
+    "status": "SUCCESS",
+    "details": "{\"name\": \"System Administrator\", \"department\": \"Central Ministry / Project Oversight\"}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "3cc4f493",
+    "timestamp": "2026-08-29T11:29:51.046985",
+    "username": "admin",
+    "role": "Guest",
+    "action": "LOGIN",
+    "status": "DENIED",
+    "details": "{\"reason\": \"Invalid credentials\"}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "fa69ed0d",
+    "timestamp": "2026-08-29T11:26:28.236769",
+    "username": "admin",
+    "role": "Admin",
+    "action": "LOGIN",
+    "status": "SUCCESS",
+    "details": "{\"name\": \"System Administrator\", \"department\": \"Central Ministry / Project Oversight\"}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "909047db",
+    "timestamp": "2026-08-29T11:17:48.399992",
+    "username": "admin",
+    "role": "Admin",
+    "action": "LOGOUT",
+    "status": "SUCCESS",
+    "details": "",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "60506bb8",
+    "timestamp": "2026-08-29T11:12:50.353538",
+    "username": "admin",
+    "role": "Admin",
+    "action": "LOGIN",
+    "status": "SUCCESS",
+    "details": "{\"name\": \"System Administrator\", \"department\": \"Central Ministry / Project Oversight\"}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "a284d942",
+    "timestamp": "2026-08-29T00:13:05.176630",
+    "username": "TestAdmin",
+    "role": "Admin",
+    "action": "MODEL_RETRAIN",
+    "status": "SUCCESS",
+    "details": "{\"version_id\": \"v1.3.0\", \"new_data_count\": 20, \"total_dataset_size\": 2040, \"accuracy\": 0.7745098039215687, \"f1\": 0.8008658008658008, \"rmse\": 39.909793609796615}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "6439aaab",
+    "timestamp": "2026-08-29T00:13:00.053715",
+    "username": "test_user",
+    "role": "Admin",
+    "action": "TEST_ACTION",
+    "status": "SUCCESS",
+    "details": "{\"key\": \"value\"}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "dbe18bcf",
+    "timestamp": "2026-08-29T00:12:32.090807",
+    "username": "test_user",
+    "role": "Admin",
+    "action": "TEST_ACTION",
+    "status": "SUCCESS",
+    "details": "{\"key\": \"value\"}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "8ea1baa2",
+    "timestamp": "2026-08-28T23:58:44.995260",
+    "username": "admin",
+    "role": "Admin",
+    "action": "LOGIN",
+    "status": "SUCCESS",
+    "details": "{\"name\": \"System Administrator\", \"department\": \"Central Ministry / Project Oversight\"}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "92b3976d",
+    "timestamp": "2026-08-28T23:58:23.606850",
+    "username": "admin",
+    "role": "Guest",
+    "action": "LOGIN",
+    "status": "DENIED",
+    "details": "{\"reason\": \"Invalid credentials\"}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "56fa85bc",
+    "timestamp": "2026-08-28T23:58:18.465880",
+    "username": "admin",
+    "role": "Guest",
+    "action": "LOGIN",
+    "status": "DENIED",
+    "details": "{\"reason\": \"Invalid credentials\"}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "7b132ce7",
+    "timestamp": "2026-08-28T23:48:44.859588",
+    "username": "TestAdmin",
+    "role": "Admin",
+    "action": "MODEL_RETRAIN",
+    "status": "SUCCESS",
+    "details": "{\"version_id\": \"v1.2.0\", \"new_data_count\": 20, \"total_dataset_size\": 2020, \"accuracy\": 0.7871287128712872, \"f1\": 0.8114035087719298, \"rmse\": 40.6242097278904}",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "event_id": "eca61dc2",
+    "timestamp": "2026-08-28T23:48:43.677670",
+    "username": "test_user",
+    "role": "Admin",
+    "action": "TEST_ACTION",
+    "status": "SUCCESS",
+    "details": "{\"key\": \"value\"}",
+    "ip_address": "127.0.0.1"
+  }
+]

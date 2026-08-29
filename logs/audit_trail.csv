@@ -1,0 +1,14 @@
+event_id,timestamp,username,role,action,status,details,ip_address
+eca61dc2,2026-08-28T23:48:43.677670,test_user,Admin,TEST_ACTION,SUCCESS,"{""key"": ""value""}",127.0.0.1
+7b132ce7,2026-08-28T23:48:44.859588,TestAdmin,Admin,MODEL_RETRAIN,SUCCESS,"{""version_id"": ""v1.2.0"", ""new_data_count"": 20, ""total_dataset_size"": 2020, ""accuracy"": 0.7871287128712872, ""f1"": 0.8114035087719298, ""rmse"": 40.6242097278904}",127.0.0.1
+56fa85bc,2026-08-28T23:58:18.465880,admin,Guest,LOGIN,DENIED,"{""reason"": ""Invalid credentials""}",127.0.0.1
+92b3976d,2026-08-28T23:58:23.606850,admin,Guest,LOGIN,DENIED,"{""reason"": ""Invalid credentials""}",127.0.0.1
+8ea1baa2,2026-08-28T23:58:44.995260,admin,Admin,LOGIN,SUCCESS,"{""name"": ""System Administrator"", ""department"": ""Central Ministry / Project Oversight""}",127.0.0.1
+dbe18bcf,2026-08-29T00:12:32.090807,test_user,Admin,TEST_ACTION,SUCCESS,"{""key"": ""value""}",127.0.0.1
+6439aaab,2026-08-29T00:13:00.053715,test_user,Admin,TEST_ACTION,SUCCESS,"{""key"": ""value""}",127.0.0.1
+a284d942,2026-08-29T00:13:05.176630,TestAdmin,Admin,MODEL_RETRAIN,SUCCESS,"{""version_id"": ""v1.3.0"", ""new_data_count"": 20, ""total_dataset_size"": 2040, ""accuracy"": 0.7745098039215687, ""f1"": 0.8008658008658008, ""rmse"": 39.909793609796615}",127.0.0.1
+60506bb8,2026-08-29T11:12:50.353538,admin,Admin,LOGIN,SUCCESS,"{""name"": ""System Administrator"", ""department"": ""Central Ministry / Project Oversight""}",127.0.0.1
+909047db,2026-08-29T11:17:48.399992,admin,Admin,LOGOUT,SUCCESS,,127.0.0.1
+fa69ed0d,2026-08-29T11:26:28.236769,admin,Admin,LOGIN,SUCCESS,"{""name"": ""System Administrator"", ""department"": ""Central Ministry / Project Oversight""}",127.0.0.1
+3cc4f493,2026-08-29T11:29:51.046985,admin,Guest,LOGIN,DENIED,"{""reason"": ""Invalid credentials""}",127.0.0.1
+d1005db4,2026-08-29T11:29:58.111150,admin,Admin,LOGIN,SUCCESS,"{""name"": ""System Administrator"", ""department"": ""Central Ministry / Project Oversight""}",127.0.0.1
